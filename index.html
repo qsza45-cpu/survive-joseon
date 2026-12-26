@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>조선시대에서 살아남기</title><meta name="theme-color" content="#0b0e1d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@300;500;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="stage" id="stage"><div class="bg" id="bg"></div><div class="cast" id="cast"></div><div class="veil"></div><canvas id="petals" aria-hidden="true"></canvas></div>
+<header class="hud" id="hud"><div class="day" id="day"></div><div class="sus" id="sus" hidden><span>의심</span><i id="susbar"></i><em id="sustxt"></em></div>
+<nav><button data-open="people">인물</button><button data-open="guide">조선살이</button><button data-open="deaths">죽은 까닭 <span id="dn">0</span></button><button id="mute" aria-pressed="false">소리 끔</button></nav></header>
+<main id="play" aria-live="polite"></main>
+<div class="card" id="card" hidden></div>
+<dialog id="book"></dialog><dialog id="world" aria-label="세계관"></dialog>
+<section class="gate" id="gate"><div class="gatein"><img src="img/logo.webp" alt="조선시대에서 살아남기"><p>사흘 뒤, 동궁전에서 한 사람이 죽는다.<br>아무래도 그게 나인 것 같다.</p><div class="btns"><button class="go" id="enter">조선에서 눈뜨기</button><button class="go sub" id="seeworld">세계관 보기</button></div><small>눈뜨기는 소리가 나오는 오 분짜리 체험이에요.<br>세계관에는 세자의 비밀이 미리 나와요.</small></div></section>
+<script src="have.js"></script><script src="data.js"></script><script src="app.js"></script><script src="world.js"></script></body></html>
